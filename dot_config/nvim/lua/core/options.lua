@@ -25,6 +25,7 @@ opt.wildmode = { "longest", "list" }
 opt.isfname:append("@-@")
 opt.swapfile = false
 opt.backup = false
+opt.updatetime = 250 -- also the delay before the cursor-line diagnostic shows
 
 -- Tint the line number instead of drawing a sign, which would hide the gitsigns
 -- bar; show the message only on the cursor line.
