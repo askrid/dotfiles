@@ -1,0 +1,5 @@
+# Moved or dropped from the repo; chezmoi would otherwise leave them in place.
+.config/nvim/lua/core/center.lua
+.config/nvim/lua/core/ruler.lua
+.config/nvim/lua/lazyconf.lua
+.config/nvim/lua/plugins/zen.lua
