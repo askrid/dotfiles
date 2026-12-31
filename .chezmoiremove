@@ -3,3 +3,4 @@
 .config/nvim/lua/core/ruler.lua
 .config/nvim/lua/lazyconf.lua
 .config/nvim/lua/plugins/zen.lua
+Library/Preferences/clangd

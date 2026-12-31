@@ -15,7 +15,3 @@ nvim-lazy-lock.json
 .config/mako
 .config/procps
 {{ end }}
-
-{{ if ne .chezmoi.os "darwin" }}
-Library
-{{ end }}
