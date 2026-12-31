@@ -16,3 +16,6 @@ nvim-lazy-lock.json
 .config/procps
 {{ end }}
 
+{{ if ne .chezmoi.os "darwin" }}
+Library
+{{ end }}
