@@ -5,13 +5,13 @@ return {
 	cmd = "Leet",
 	opts = {
 		lang = "cpp",
-		storage = { home = vim.fn.expand("~/repos/grind") },
+		storage = { home = vim.fn.expand("~/repos/grind/solutions") },
 		picker = { provider = "telescope" },
 		plugins = { non_standalone = true }, -- allow :Leet in a running session
 		injector = {
 			cpp = {
 				imports = function()
-					return { '#include "leetcode.h"' }
+					return { '#include "../leetcode.h"' }
 				end,
 			},
 		},
