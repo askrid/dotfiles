@@ -38,4 +38,8 @@ alias fetch="fastfetch"
 alias claude="CLAUDE_CODE_GATEWAY_HINT_HEADERS=1 caffeinate wye claude -- --dangerously-skip-permissions"
 # Apple top has no config file; mirrors ~/.config/procps/toprc on Linux.
 alias top="top -S -s 3 -o cpu -stats pid,user,mem,state,cpu,time,command"
+# Apple clang defaults to C++14.
+alias c++="c++ -std=c++20"
+alias g++="g++ -std=c++20"
+alias clang++="clang++ -std=c++20"
 {{- end }}
