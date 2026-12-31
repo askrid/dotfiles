@@ -6,6 +6,6 @@ return {
 		-- Any sysroot ("discover" is the default) skips lspconfig's blocking cargo
 		-- probe on every Rust buffer.
 		vim.lsp.config("rust_analyzer", { settings = { ["rust-analyzer"] = { cargo = { sysroot = "discover" } } } })
-		vim.lsp.enable({ "bashls", "clangd", "gopls", "lua_ls", "pyright", "rust_analyzer", "ts_ls" })
+		vim.lsp.enable({ "bashls", "clangd", "gopls", "lua_ls", "pyright", "rust_analyzer", "tsc" })
 	end,
 }
