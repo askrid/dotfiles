@@ -1,6 +1,7 @@
 README.md
 Brewfile
 # Linked from ~, so changes the tools make land in the repo.
+claude-settings.json
 nvim-lazy-lock.json
 
 {{ if ne .chezmoi.os "linux" }}
